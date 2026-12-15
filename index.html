@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Student Examination Portal</title>
+<meta name="description" content="Find your examination schedule, room and seat.">
+<meta name="theme-color" content="#eceeec">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261216t">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="#/" aria-label="Home"><span class="mk"><img src="logo.png" alt="" width="56" height="56"></span><span class="bt"><b>Student Examination Portal</b></span></a>
+    <p class="sl">Main</p>
+    <nav class="nav" id="links" aria-label="Sections"></nav>
+    <p class="sl">Others</p>
+    <nav class="nav" id="links2" aria-label="More"></nav>
+    <div class="me-box">
+      <div class="me-p"><span class="av" id="topAv" title="Selected student"></span>
+        <div class="me-n"><b id="meName"></b><small id="meSub"></small></div></div>
+      <button class="ghost me-x" id="meClear" type="button">Not you? Clear</button>
+    </div>
+    <div class="side-f">
+      <small id="dataMode"></small>
+    </div>
+  </aside>
+  <section class="main">
+    <div id="app"></div>
+  </section>
+</div>
+<div class="gate hide instant" id="gate" inert></div>
+<script src="app.js?v=20261216t"></script>
+</body>
+</html>
