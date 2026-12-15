@@ -120,7 +120,7 @@ $("meClear").onclick = () => choose("");
 function route() {
   const id = location.hash.replace(/^#\/?/, ""); nav(); avatar();
   const r = ROUTES.find(x => x.id === id) || (id === "announcements" || id === "reminders" ? { id } : null);
-  $("app").innerHTML = "";
+  $("app").innerHTML = ""; $("app").onclick = null;
   if (r && id) { ({ timetable: pageTimetable, makeup: pageMakeup, rooms: pageRooms, announcements: pageAnnouncements, reminders: pageReminders }[id])(); window.scrollTo({ top: 0 }); }
   else { home(); window.scrollTo({ top: 0 }); }
   status(); gateSync();
